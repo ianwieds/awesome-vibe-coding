@@ -69,6 +69,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [Claude Design](https://claude.com/product/design) - Anthropic tool that drafts prototypes, decks and one-pagers from a description.
 - [Figma Make](https://www.figma.com/make/) - Figma's tool that turns prompts and existing designs into working prototypes.
 - [Framer AI](https://www.framer.com/ai/) - Generates editable website pages on the Framer canvas, with CMS and hosting.
+- [Kite](https://kite.new) - Design canvas where AI agents draw editable frames over MCP, with HTML, React or Tailwind export.
 - [OpenDesign](https://github.com/nexu-io/open-design) - Open-source design workspace that turns a brief into a prototype that follows your design system.
 - [Readdy](https://readdy.ai) - Website builder that generates a site with a backend, SEO tools and hosting from a prompt.
 - [Rosebud](https://rosebud.ai) - Builds playable browser games from prompts or templates and publishes them.
