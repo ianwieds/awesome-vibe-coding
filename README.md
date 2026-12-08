@@ -148,6 +148,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [InstantDB](https://github.com/instantdb/instant) - Backend with auth, permissions, storage and realtime sync, built for AI-coded apps.
 - [Neon](https://neon.com) - Serverless Postgres that app-building platforms create per project through an API.
 - [Supabase](https://github.com/supabase/supabase) - Postgres backend with auth, storage and APIs that Lovable, Bolt and v0 connect to.
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT screening (zero crypto withdrawals).
 
 ## Starter templates
 
