@@ -118,6 +118,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [HAPI](https://github.com/tiann/hapi) - App for driving Claude Code, Codex and other agents from a phone or browser.
 - [Kiro](https://kiro.dev) - AWS editor that turns prompts into specs, then builds them with agents.
 - [Orca](https://github.com/stablyai/orca) - Workspace for running a fleet of coding agents in parallel on your own subscriptions.
+- [ProPR](https://github.com/integry/propr) - Runs agents in isolated Docker containers and Git worktrees to turn GitHub issues into PRs.
 - [Qoder](https://qoder.com) - Agentic IDE that hands whole tasks to autonomous coding agents.
 - [Superset](https://github.com/superset-sh/superset) - Desktop app that runs many coding agents at once, each in its own git worktree.
 - [Tempo](https://www.tempo.new) - Turns customer feedback, issues and requirements into reviewed pull requests with agents.
