@@ -49,6 +49,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [HeyBoss](https://heyboss.ai) - Builds sites and apps from a prompt, with templates, CRM, SEO and payments included.
 - [Leap](https://leap.new) - Agent that builds backend-heavy apps and deploys them to your own AWS or GCP account.
 - [Lovable](https://lovable.dev) - Builds full-stack web apps from chat, with a Supabase backend, GitHub sync and hosting.
+- [OmniBuild Better](https://omnibuildbetter.com) - Turns a prompt into a React app you can preview, edit in chat and download.
 - [Replit Agent](https://replit.com/products/agent) - Agent inside Replit that builds, tests and deploys apps from a plain description.
 - [Rocket](https://www.rocket.new) - Researches the market for an idea, then generates and deploys web and mobile apps.
 - [Same](https://same.new) - Builds new websites and full-stack apps from a prompt, or clones one from a URL.
