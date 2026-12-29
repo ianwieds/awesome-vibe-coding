@@ -152,6 +152,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 ## Starter templates
 
 - [Awesome CursorRules](https://github.com/PatrickJS/awesome-cursorrules) - Rules files per framework that set how Cursor's agent writes code in a project.
+- [DSH Explore](https://dshapp.ai/templates) - Pairs starter prompts for games, dashboards and 3D scenes with interactive examples.
 - [Lovable Templates](https://lovable.dev/templates) - Starter apps and sites to remix in Lovable instead of prompting from scratch.
 - [Open SaaS](https://github.com/wasp-lang/open-saas) - Free Wasp SaaS starter with auth, payments and admin, set up for AI coding agents.
 - [v0 Templates](https://v0.app/templates) - Community and Vercel templates to fork in v0 as the start of a project.
