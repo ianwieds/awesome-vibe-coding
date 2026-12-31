@@ -72,6 +72,7 @@ Vibe coding is building software by describing what you want to an AI and steeri
 - [OpenDesign](https://github.com/nexu-io/open-design) - Open-source design workspace that turns a brief into a prototype that follows your design system.
 - [Readdy](https://readdy.ai) - Website builder that generates a site with a backend, SEO tools and hosting from a prompt.
 - [Rosebud](https://rosebud.ai) - Builds playable browser games from prompts or templates and publishes them.
+- [Silt](https://silt.app) - Visual coding-agent canvas for editing a running React app and opening pull requests.
 - [Stitch](https://stitch.withgoogle.com) - Google Labs tool that generates UI designs and front-end code from text or images.
 - [Superdesign](https://www.superdesign.dev) - Design agent that generates UI mockups and components from a prompt on a canvas.
 - [Websim](https://websim.com) - Community where people prompt interactive web pages and games and remix each other's.
